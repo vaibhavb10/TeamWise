@@ -1,0 +1,51 @@
+services:
+  backend:
+    build: ./backend
+    container_name: teamsync-backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend:/app
+    environment:
+      DATABASE_URL: postgresql://postgres:postgres@db:5432/teamsync
+    depends_on:
+      db:
+        condition: service_healthy
+    networks:
+      - teamsync-network
+
+  frontend:
+    build: ./frontend
+    container_name: teamsync-frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+    networks:
+      - teamsync-network
+
+  db:
+    image: postgres:16
+    container_name: teamsync-db
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: teamsync
+    ports:
+      - "5432:5432"
+    volumes:
+      - teamsync_db_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d teamsync"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+    networks:
+      - teamsync-network
+
+volumes:
+  teamsync_db_data:
+
+networks:
+  teamsync-network:
+    driver: bridge

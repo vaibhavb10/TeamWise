@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TeamSync - Project Team Matcher</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>TeamSync - Project Team Matcher</h1>
+        <p class="subtitle">
+            Generate project-based trainee teams based on skills, roles, availability, and project requirements.
+        </p>
+
+        <div class="dashboard">
+            <div class="stat-card">
+                <h3 id="totalTrainees">0</h3>
+                <p>Total Trainees</p>
+            </div>
+
+            <div class="stat-card">
+                <h3 id="totalRoles">0</h3>
+                <p>Unique Roles</p>
+            </div>
+
+            <div class="stat-card">
+                <h3 id="avgCommunication">0</h3>
+                <p>Avg Communication</p>
+            </div>
+        </div>
+
+        <div class="section-box">
+            <h2>Generate General Teams</h2>
+
+            <label>Enter Team Size:</label>
+            <input type="number" id="teamSize" value="4" min="2">
+
+            <button onclick="generateTeams()">Generate Teams</button>
+        </div>
+
+        <div class="section-box">
+            <h2>Add New Trainee</h2>
+
+            <input type="text" id="name" placeholder="Trainee Name">
+            <input type="text" id="skills" placeholder="Skills separated by comma">
+            <input type="text" id="role" placeholder="Preferred Role">
+            <input type="number" id="communication" placeholder="Communication Level" min="1" max="10">
+            <input type="text" id="domainInterest" placeholder="Domain Interest e.g. Web, AI, Data">
+<select id="availabilityStatus">
+    <option value="Available">Available</option>
+    <option value="Assigned">Assigned</option>
+</select>
+<input type="text" id="currentProject" placeholder="Current Project">
+<input type="text" id="experienceLevel" placeholder="Experience Level e.g. Beginner, Intermediate">
+
+            <button onclick="addTrainee()">Add Trainee</button>
+        </div>
+
+        <div class="section-box" id="editBox" style="display: none;">
+            <h2>Edit Trainee</h2>
+
+            <input type="hidden" id="editId">
+            <input type="text" id="editName" placeholder="Trainee Name">
+            <input type="text" id="editSkills" placeholder="Skills separated by comma">
+            <input type="text" id="editRole" placeholder="Preferred Role">
+            <input type="number" id="editCommunication" placeholder="Communication Level" min="1" max="10">
+            <input type="text" id="editDomainInterest" placeholder="Domain Interest">
+<select id="editAvailabilityStatus">
+    <option value="Available">Available</option>
+    <option value="Assigned">Assigned</option>
+</select>
+<input type="text" id="editCurrentProject" placeholder="Current Project">
+<input type="text" id="editExperienceLevel" placeholder="Experience Level">
+
+            <button onclick="updateTrainee()">Update Trainee</button>
+        </div>
+
+        <div class="section-box">
+            <h2>Add New Project</h2>
+
+            <input type="text" id="projectName" placeholder="Project Name">
+            <input type="text" id="projectDomain" placeholder="Project Domain">
+            <input type="text" id="requiredSkills" placeholder="Required Skills separated by comma">
+            <input type="text" id="requiredRoles" placeholder="Required Roles separated by comma">
+            <input type="number" id="projectTeamSize" placeholder="Team Size" min="2">
+            <input type="text" id="experienceRequired" placeholder="Experience Required">
+
+            <button onclick="addProject()">Add Project</button>
+        </div>
+
+        <div class="section-box">
+            <h2>All Projects</h2>
+
+            <button id="toggleProjectsBtn" onclick="toggleProjects()">View Projects</button>
+
+            <div id="projectList"></div>
+        </div>
+
+        <div class="section-box">
+            <h2>All Trainees</h2>
+
+            <button id="toggleTraineesBtn" onclick="toggleTrainees()">View Trainees</button>
+
+            <div class="filter-box">
+                <input type="text" id="searchInput" placeholder="Search trainee by name or skill" oninput="renderTrainees()">
+
+                <select id="roleFilter" onchange="renderTrainees()">
+                    <option value="">All Roles</option>
+                </select>
+            </div>
+
+            <div id="traineeList"></div>
+        </div>
+
+        <div class="section-box">
+            <h2>Generated Result</h2>
+            <div id="result"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

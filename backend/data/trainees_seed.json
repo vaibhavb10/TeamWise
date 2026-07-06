@@ -1,0 +1,142 @@
+[
+    {
+        "id": 1,
+        "name": "Vaibhav",
+        "skills": ["Python", "SQL", "FastAPI"],
+        "preferred_role": "Backend Developer",
+        "communication_level": 8
+    },
+    {
+        "id": 2,
+        "name": "Aman",
+        "skills": ["HTML", "CSS", "JavaScript"],
+        "preferred_role": "Frontend Developer",
+        "communication_level": 7
+    },
+    {
+        "id": 3,
+        "name": "Riya",
+        "skills": ["Testing", "Documentation", "Communication"],
+        "preferred_role": "Tester",
+        "communication_level": 9
+    },
+    {
+        "id": 4,
+        "name": "Neha",
+        "skills": ["UI Design", "Figma", "CSS"],
+        "preferred_role": "UI Designer",
+        "communication_level": 6
+    },
+    {
+        "id": 5,
+        "name": "Rahul",
+        "skills": ["Java", "Spring Boot", "MySQL"],
+        "preferred_role": "Backend Developer",
+        "communication_level": 7
+    },
+    {
+        "id": 6,
+        "name": "Priya",
+        "skills": ["React", "JavaScript", "API Integration"],
+        "preferred_role": "Frontend Developer",
+        "communication_level": 8
+    },
+    {
+        "id": 7,
+        "name": "Karan",
+        "skills": ["Excel", "Analysis", "Presentation"],
+        "preferred_role": "Business Analyst",
+        "communication_level": 9
+    },
+    {
+        "id": 8,
+        "name": "Sneha",
+        "skills": ["Python", "Machine Learning", "Data Analysis"],
+        "preferred_role": "Data Analyst",
+        "communication_level": 7
+    },
+    {
+        "id": 9,
+        "name": "Arjun",
+        "skills": ["Docker", "Linux", "Git"],
+        "preferred_role": "DevOps Engineer",
+        "communication_level": 6
+    },
+    {
+        "id": 10,
+        "name": "Meera",
+        "skills": ["Figma", "Wireframing", "User Research"],
+        "preferred_role": "UI/UX Designer",
+        "communication_level": 8
+    },
+    {
+        "id": 11,
+        "name": "Nikhil",
+        "skills": ["Node.js", "MongoDB", "Express"],
+        "preferred_role": "Backend Developer",
+        "communication_level": 7
+    },
+    {
+        "id": 12,
+        "name": "Ananya",
+        "skills": ["React", "CSS", "Responsive Design"],
+        "preferred_role": "Frontend Developer",
+        "communication_level": 8
+    },
+    {
+        "id": 13,
+        "name": "Sahil",
+        "skills": ["Manual Testing", "Bug Reporting", "Test Cases"],
+        "preferred_role": "QA Tester",
+        "communication_level": 7
+    },
+    {
+        "id": 14,
+        "name": "Isha",
+        "skills": ["Power BI", "Excel", "Data Visualization"],
+        "preferred_role": "Data Analyst",
+        "communication_level": 9
+    },
+    {
+        "id": 15,
+        "name": "Rohit",
+        "skills": ["Java", "OOP", "Database Design"],
+        "preferred_role": "Software Developer",
+        "communication_level": 6
+    },
+    {
+        "id": 16,
+        "name": "Simran",
+        "skills": ["Communication", "Requirement Analysis", "Documentation"],
+        "preferred_role": "Business Analyst",
+        "communication_level": 9
+    },
+    {
+        "id": 17,
+        "name": "Dev",
+        "skills": ["Cybersecurity", "Networking", "Linux"],
+        "preferred_role": "Security Analyst",
+        "communication_level": 7
+    },
+    {
+        "id": 18,
+        "name": "Pooja",
+        "skills": ["Python", "Pandas", "Data Cleaning"],
+        "preferred_role": "Data Engineer",
+        "communication_level": 8
+    },
+    {
+        "id": 19,
+        "name": "Harsh",
+        "skills": ["GitHub", "Docker", "CI/CD"],
+        "preferred_role": "DevOps Engineer",
+        "communication_level": 7
+    },
+    {
+        "id": 20,
+        "name": "Tanya",
+        "skills": ["Presentation", "Client Handling", "Research"],
+        "preferred_role": "Project Coordinator",
+        "communication_level": 9
+    }
+]
